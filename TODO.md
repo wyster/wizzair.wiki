@@ -1,4 +1,4 @@
 * Docker
-* Php-cs-fixer
+* PhpStan
 * OpenAPI
 * Tests with fixtures
